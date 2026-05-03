@@ -1,0 +1,24 @@
+{
+  "name": "@multinex/skill-autonomous-qa",
+  "version": "1.0.0",
+  "description": "Multinex Autonomous QA Inspector AI Skill. Evaluates directories, applies fixes, and guarantees production-readiness.",
+  "main": "SKILL.md",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "Multinex AI <engineering@multinex.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/multinex-ai/skill-autonomous-qa.git"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "skill",
+    "multinex",
+    "qa",
+    "autonomous",
+    "remediation"
+  ]
+}

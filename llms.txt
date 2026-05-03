@@ -1,0 +1,11 @@
+# Autonomous QA Inspector Skill
+
+This package provides the `SKILL.md` configuration for the Multinex Autonomous QA Inspector.
+
+## Capabilities
+- Analyzes code for error handling, race conditions, memory leaks, and missing coverage.
+- Autonomously applies fixes (sanitization, try/catch, retry logic).
+- Outputs a strict JSON report containing `status` (APPROVED, NEEDS_REVISION, CRITICAL_FAILURE) and `applied_fixes`.
+
+## Usage
+Inject `SKILL.md` into your LLM's system prompt to activate these capabilities. The agent will require tool access to `run_shell_command`, `read_file`, and `write_file`.
